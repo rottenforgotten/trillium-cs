@@ -55,7 +55,7 @@ async def main():
                     hitlist.append((gizmo,thingy+movement))
         # math phase
         if tx != px:
-            if tx > px:      
+            if tx > px:
                 px += speed       
             elif tx < px:
                 px -= speed
